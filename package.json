@@ -1,0 +1,25 @@
+{
+  "name": "conut",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ngysytho/Conut.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ngysytho/Conut/issues"
+  },
+  "homepage": "https://github.com/ngysytho/Conut#readme",
+  "dependencies": {
+    "expo": "^54.0.10",
+    "react-native": "^0.81.4"
+  }
+}
